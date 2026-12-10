@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { Braces, FileDiff, FilePen } from 'lucide-react';
+import { Braces, Disc3, FileDiff, FilePen } from 'lucide-react';
 
 type ToolDefinition = {
   /** Key used for translations in the `Tools` namespace. */
@@ -11,6 +11,7 @@ type ToolDefinition = {
 
 /** All tools in display order; drives the hub, the navigation and the sitemap. */
 export const TOOLS = [
+  { id: 'wheel_of_names', slug: 'wheel-of-names', icon: Disc3 },
   { id: 'text_diff', slug: 'text-diff', icon: FileDiff },
   { id: 'js_beautify', slug: 'js-beautify', icon: Braces },
   { id: 'markdown_editor', slug: 'markdown-editor', icon: FilePen },

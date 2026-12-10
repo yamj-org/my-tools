@@ -12,7 +12,9 @@
     "markdown_editor_name": "Markdown editor",
     "markdown_editor_description": "Write Markdown with a live preview and export it as HTML.",
     "js_beautify_name": "JS beautify",
-    "js_beautify_description": "Format messy or minified JavaScript, JSON, CSS and HTML."
+    "js_beautify_description": "Format messy or minified JavaScript, JSON, CSS and HTML.",
+    "wheel_of_names_name": "Wheel of names",
+    "wheel_of_names_description": "Spin a wheel to pick a random name, with a winners history."
   },
   "HomePage": {
     "meta_title": "All tools",
@@ -112,6 +114,27 @@
     "beautify_button": "Beautify",
     "clear_button": "Clear",
     "shortcut_hint": "Ctrl + Enter to beautify"
+  },
+  "WheelOfNamesPage": {
+    "meta_title": "Wheel of names",
+    "meta_description": "Enter names, spin the wheel and get a fair random winner. Names and winners are saved in your browser."
+  },
+  "WheelOfNames": {
+    "names_label": "Names, one per line",
+    "sample_names": "Ann\nBen\nChloe\nDuc\nEmma\nFinn",
+    "entries_count": "{count, plural, one {# entry} other {# entries}} (min {min}, max {max})",
+    "shuffle_button": "Shuffle",
+    "sort_button": "Sort A–Z",
+    "spin_button": "Spin the wheel",
+    "spinning": "Spinning…",
+    "shortcut_hint": "Ctrl + Enter or click the wheel to spin",
+    "empty_wheel": "Add names to fill the wheel",
+    "winner_title": "The winner is",
+    "remove_winner": "Remove from wheel",
+    "close_button": "Close",
+    "history_title": "Winners",
+    "history_empty": "No winners yet.",
+    "clear_history": "Clear"
   },
   "CopyButton": {
     "copy": "Copy",

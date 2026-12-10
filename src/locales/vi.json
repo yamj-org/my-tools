@@ -12,7 +12,9 @@
     "markdown_editor_name": "Soạn Markdown",
     "markdown_editor_description": "Viết Markdown với bản xem trước trực tiếp và xuất ra HTML.",
     "js_beautify_name": "Làm đẹp mã JS",
-    "js_beautify_description": "Định dạng lại JavaScript, JSON, CSS và HTML bị rút gọn hoặc lộn xộn."
+    "js_beautify_description": "Định dạng lại JavaScript, JSON, CSS và HTML bị rút gọn hoặc lộn xộn.",
+    "wheel_of_names_name": "Vòng quay tên",
+    "wheel_of_names_description": "Quay vòng để chọn ngẫu nhiên một cái tên, kèm lịch sử người thắng."
   },
   "HomePage": {
     "meta_title": "Tất cả công cụ",
@@ -112,6 +114,27 @@
     "beautify_button": "Làm đẹp",
     "clear_button": "Xoá",
     "shortcut_hint": "Ctrl + Enter để làm đẹp"
+  },
+  "WheelOfNamesPage": {
+    "meta_title": "Vòng quay tên",
+    "meta_description": "Nhập danh sách tên, quay vòng và chọn ngẫu nhiên công bằng. Tên và người thắng được lưu trong trình duyệt."
+  },
+  "WheelOfNames": {
+    "names_label": "Danh sách tên, mỗi dòng một tên",
+    "sample_names": "An\nBình\nChi\nĐức\nGiang\nHà",
+    "entries_count": "{count, plural, other {# mục}} (tối thiểu {min}, tối đa {max})",
+    "shuffle_button": "Xáo trộn",
+    "sort_button": "Sắp xếp A–Z",
+    "spin_button": "Quay",
+    "spinning": "Đang quay…",
+    "shortcut_hint": "Nhấn Ctrl + Enter hoặc bấm vào vòng để quay",
+    "empty_wheel": "Thêm tên để tạo vòng quay",
+    "winner_title": "Người được chọn là",
+    "remove_winner": "Loại khỏi vòng",
+    "close_button": "Đóng",
+    "history_title": "Người thắng",
+    "history_empty": "Chưa có người thắng.",
+    "clear_history": "Xoá"
   },
   "CopyButton": {
     "copy": "Sao chép",
