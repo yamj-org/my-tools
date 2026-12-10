@@ -1,0 +1,18 @@
+{
+  "RootLayout": {
+    "home_link": "Trang chủ"
+  },
+  "BaseTemplate": {
+    "description": "Công cụ hằng ngày ở một nơi",
+    "footer_text": "© {year} {name}. Xây dựng với <author></author>.",
+    "main_navigation_label": "Điều hướng chính"
+  },
+  "HomePage": {
+    "meta_title": "MyToolkits",
+    "meta_description": "Công cụ miễn phí trên trình duyệt: mã QR, tra cứu IP, vòng quay tên, làm đẹp mã, soạn Markdown và so sánh văn bản.",
+    "title": "Tất cả công cụ"
+  },
+  "LocaleSwitcher": {
+    "change_language": "Đổi ngôn ngữ"
+  }
+}
