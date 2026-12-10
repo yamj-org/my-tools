@@ -26,7 +26,7 @@ export const LocaleSwitcher = () => {
     <select
       defaultValue={locale}
       onChange={handleChange}
-      className="border border-gray-300 font-medium focus:outline-hidden focus-visible:ring-3"
+      className="rounded-lg border border-zinc-300 bg-white px-2 py-1 text-sm font-medium text-zinc-700 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-blue-500 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200"
       aria-label={t('change_language')}
     >
       {routing.locales.map((elt) => (
