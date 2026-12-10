@@ -14,7 +14,9 @@
     "js_beautify_name": "Làm đẹp mã JS",
     "js_beautify_description": "Định dạng lại JavaScript, JSON, CSS và HTML bị rút gọn hoặc lộn xộn.",
     "wheel_of_names_name": "Vòng quay tên",
-    "wheel_of_names_description": "Quay vòng để chọn ngẫu nhiên một cái tên, kèm lịch sử người thắng."
+    "wheel_of_names_description": "Quay vòng để chọn ngẫu nhiên một cái tên, kèm lịch sử người thắng.",
+    "what_is_my_ip_name": "IP của tôi",
+    "what_is_my_ip_description": "Xem địa chỉ IPv4, IPv6 công khai, vị trí và nhà mạng của bạn."
   },
   "HomePage": {
     "meta_title": "Tất cả công cụ",
@@ -135,6 +137,38 @@
     "history_title": "Người thắng",
     "history_empty": "Chưa có người thắng.",
     "clear_history": "Xoá"
+  },
+  "WhatIsMyIpPage": {
+    "meta_title": "Địa chỉ IP của tôi là gì",
+    "meta_description": "Xem địa chỉ IPv4 và IPv6 công khai cùng vị trí gần đúng, nhà mạng và múi giờ, hoặc tra cứu một IP bất kỳ."
+  },
+  "IpLookup": {
+    "your_ip_title": "Địa chỉ IP công khai của bạn",
+    "ipv4_label": "IPv4",
+    "ipv6_label": "IPv6",
+    "not_detected": "Không phát hiện",
+    "lookup_label": "Tra cứu địa chỉ IP",
+    "lookup_placeholder": "8.8.8.8 hoặc 2001:4860:4860::8888",
+    "lookup_button": "Tra cứu",
+    "my_ip_button": "IP của tôi",
+    "refresh_button": "Làm mới",
+    "details_title": "Thông tin về {ip}",
+    "version_badge": "IPv{version}",
+    "country": "Quốc gia",
+    "region": "Vùng",
+    "city": "Thành phố",
+    "postal": "Mã bưu chính",
+    "timezone": "Múi giờ",
+    "isp": "Nhà mạng",
+    "organization": "Tổ chức",
+    "asn": "ASN",
+    "coordinates": "Toạ độ",
+    "unknown": "Không rõ",
+    "view_map": "Xem trên bản đồ",
+    "private_notice": "Đây là địa chỉ mạng nội bộ hoặc riêng nên không có vị trí công khai.",
+    "invalid_ip": "Địa chỉ IP không hợp lệ",
+    "lookup_error": "Hiện chưa lấy được thông tin IP",
+    "privacy_note": "Vị trí chỉ là gần đúng. Địa chỉ được phát hiện qua ipify và định vị qua ipwho.is; không có gì được lưu lại."
   },
   "CopyButton": {
     "copy": "Sao chép",

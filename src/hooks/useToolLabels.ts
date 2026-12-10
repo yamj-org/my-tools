@@ -10,6 +10,10 @@ export const useToolLabels = () => {
   const t = useTranslations('Tools');
 
   const labels: Record<ToolId, { name: string; description: string }> = {
+    what_is_my_ip: {
+      name: t('what_is_my_ip_name'),
+      description: t('what_is_my_ip_description'),
+    },
     wheel_of_names: {
       name: t('wheel_of_names_name'),
       description: t('wheel_of_names_description'),

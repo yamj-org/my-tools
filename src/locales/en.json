@@ -14,7 +14,9 @@
     "js_beautify_name": "JS beautify",
     "js_beautify_description": "Format messy or minified JavaScript, JSON, CSS and HTML.",
     "wheel_of_names_name": "Wheel of names",
-    "wheel_of_names_description": "Spin a wheel to pick a random name, with a winners history."
+    "wheel_of_names_description": "Spin a wheel to pick a random name, with a winners history.",
+    "what_is_my_ip_name": "What is my IP",
+    "what_is_my_ip_description": "See your public IPv4 and IPv6 address, location and ISP."
   },
   "HomePage": {
     "meta_title": "All tools",
@@ -135,6 +137,38 @@
     "history_title": "Winners",
     "history_empty": "No winners yet.",
     "clear_history": "Clear"
+  },
+  "WhatIsMyIpPage": {
+    "meta_title": "What is my IP address",
+    "meta_description": "See your public IPv4 and IPv6 addresses with their approximate location, ISP and time zone, or look up any IP."
+  },
+  "IpLookup": {
+    "your_ip_title": "Your public IP address",
+    "ipv4_label": "IPv4",
+    "ipv6_label": "IPv6",
+    "not_detected": "Not detected",
+    "lookup_label": "Look up an IP address",
+    "lookup_placeholder": "8.8.8.8 or 2001:4860:4860::8888",
+    "lookup_button": "Look up",
+    "my_ip_button": "My IP",
+    "refresh_button": "Refresh",
+    "details_title": "Details for {ip}",
+    "version_badge": "IPv{version}",
+    "country": "Country",
+    "region": "Region",
+    "city": "City",
+    "postal": "Postal code",
+    "timezone": "Time zone",
+    "isp": "ISP",
+    "organization": "Organization",
+    "asn": "ASN",
+    "coordinates": "Coordinates",
+    "unknown": "Unknown",
+    "view_map": "View on map",
+    "private_notice": "This is a local or private network address, so it has no public location.",
+    "invalid_ip": "Invalid IP address",
+    "lookup_error": "IP details are unavailable right now",
+    "privacy_note": "Locations are approximate. Addresses are detected with ipify and located with ipwho.is; nothing is stored."
   },
   "CopyButton": {
     "copy": "Copy",

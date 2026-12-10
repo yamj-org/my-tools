@@ -4,6 +4,7 @@ import * as z from 'zod';
 import { Env } from '@/libs/Env';
 import { logger } from '@/libs/Logger';
 import { getClientIp, isPrivateIp, isValidIp } from '@/libs/tools/ClientIp';
+import type { IpInfo } from '@/libs/tools/IpInfo';
 
 const geoResponseSchema = z.object({
   success: z.boolean(),
@@ -68,13 +69,17 @@ export const GET = async (request: NextRequest) => {
   const ip = requestedIp ?? getClientIp(request.headers);
 
   if (!ip) {
-    return NextResponse.json({ ip: null, isPrivate: true, geo: null }, { headers: NO_STORE });
+    return NextResponse.json({ ip: null, isPrivate: true, geo: null } satisfies IpInfo, {
+      headers: NO_STORE,
+    });
   }
 
-  const version = ip.includes(':') ? 6 : 4;
+  const version: 4 | 6 = ip.includes(':') ? 6 : 4;
 
   if (isPrivateIp(ip)) {
-    return NextResponse.json({ ip, version, isPrivate: true, geo: null }, { headers: NO_STORE });
+    return NextResponse.json({ ip, version, isPrivate: true, geo: null } satisfies IpInfo, {
+      headers: NO_STORE,
+    });
   }
 
   const geo = await lookupGeo(ip).catch((error: unknown) => {
@@ -83,5 +88,7 @@ export const GET = async (request: NextRequest) => {
     return null;
   });
 
-  return NextResponse.json({ ip, version, isPrivate: false, geo }, { headers: NO_STORE });
+  return NextResponse.json({ ip, version, isPrivate: false, geo } satisfies IpInfo, {
+    headers: NO_STORE,
+  });
 };
