@@ -10,6 +10,10 @@ export const useToolLabels = () => {
   const t = useTranslations('Tools');
 
   const labels: Record<ToolId, { name: string; description: string }> = {
+    qr_code_generator: {
+      name: t('qr_code_generator_name'),
+      description: t('qr_code_generator_description'),
+    },
     what_is_my_ip: {
       name: t('what_is_my_ip_name'),
       description: t('what_is_my_ip_description'),
