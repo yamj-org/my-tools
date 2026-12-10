@@ -14,6 +14,10 @@ export const useToolLabels = () => {
       name: t('qr_code_generator_name'),
       description: t('qr_code_generator_description'),
     },
+    image_converter: {
+      name: t('image_converter_name'),
+      description: t('image_converter_description'),
+    },
     what_is_my_ip: {
       name: t('what_is_my_ip_name'),
       description: t('what_is_my_ip_description'),

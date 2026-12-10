@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test';
 
 const TOOL_PAGES = [
   { path: '/tools/qr-code-generator', title: 'QR code generator' },
+  { path: '/tools/image-converter', title: 'PNG ↔ WebP converter' },
   { path: '/tools/what-is-my-ip', title: 'What is my IP address' },
   { path: '/tools/wheel-of-names', title: 'Wheel of names' },
   { path: '/tools/text-diff', title: 'Text diff and word count' },
@@ -79,6 +80,22 @@ test.describe('Tools', () => {
       await page.getByRole('button', { name: 'Beautify' }).click();
 
       await expect(page.getByLabel('Formatted code')).toHaveValue('if (a) {\n  b()\n}\n');
+    });
+  });
+
+  test.describe('Image converter', () => {
+    test('converts a PNG to WebP in the browser', async ({ page }) => {
+      await page.goto('/tools/image-converter');
+
+      await page.getByLabel('Choose images').setInputFiles('public/favicon-32x32.png');
+
+      await expect(page.getByText('favicon-32x32.webp')).toBeVisible();
+
+      const downloadPromise = page.waitForEvent('download');
+      await page.getByRole('button', { name: 'Download', exact: true }).click();
+      const download = await downloadPromise;
+
+      expect(download.suggestedFilename()).toBe('favicon-32x32.webp');
     });
   });
 

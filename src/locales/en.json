@@ -18,7 +18,9 @@
     "what_is_my_ip_name": "What is my IP",
     "what_is_my_ip_description": "See your public IPv4 and IPv6 address, location and ISP.",
     "qr_code_generator_name": "QR code generator",
-    "qr_code_generator_description": "Create QR codes for links, WiFi, contacts and more, with colors and a logo."
+    "qr_code_generator_description": "Create QR codes for links, WiFi, contacts and more, with colors and a logo.",
+    "image_converter_name": "PNG ↔ WebP converter",
+    "image_converter_description": "Convert PNG, JPG and WebP images in bulk, right in your browser."
   },
   "HomePage": {
     "meta_title": "All tools",
@@ -237,6 +239,31 @@
     "history_title": "Recent QR codes",
     "history_empty": "Saved QR codes appear here.",
     "clear_history": "Clear"
+  },
+  "ImageConverterPage": {
+    "meta_title": "PNG ↔ WebP converter",
+    "meta_description": "Convert PNG and JPG to WebP, or WebP back to PNG and JPG, in bulk. Images are converted in your browser and never uploaded."
+  },
+  "ImageConverter": {
+    "format_label": "Convert to",
+    "quality_label": "Quality: {quality}",
+    "quality_lossless": "PNG is lossless",
+    "reconvert_button": "Convert again",
+    "drop_title": "Drop images here or click to choose",
+    "drop_hint": "PNG, JPG, WebP, GIF, BMP or AVIF · up to {maxFiles} files, {maxSize} each",
+    "choose_files": "Choose images",
+    "rejected_files": "{count, plural, one {# file was skipped} other {# files were skipped}}: not an image, over the size limit or over the file limit",
+    "results_title": "{count, plural, one {# image} other {# images}}",
+    "total_summary": "{before} → {after} ({change})",
+    "download_zip": "Download all (ZIP)",
+    "clear_button": "Clear",
+    "status_converting": "Converting…",
+    "status_unsupported": "Your browser can't create this format",
+    "status_failed": "This file can't be read as an image",
+    "size_change": "{before} → {after} ({change}) · {width} × {height}",
+    "download_button": "Download",
+    "remove_file": "Remove {name}",
+    "privacy_note": "Images are converted on your device and never uploaded."
   },
   "CopyButton": {
     "copy": "Copy",

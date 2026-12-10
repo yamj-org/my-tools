@@ -5,6 +5,7 @@ Everyday tools in one Next.js site. Every tool runs in the browser except the IP
 | Tool | Path | What it does |
 | --- | --- | --- |
 | QR code generator | `/tools/qr-code-generator` | URL, text, email, phone, SMS, WiFi, contact card, location and event codes. Colors, margin, error correction and logo. PNG, JPG or SVG download, copy image, saved history. |
+| PNG ↔ WebP converter | `/tools/image-converter` | Bulk convert PNG, JPG and WebP (also reads GIF, BMP, AVIF) to WebP, PNG or JPG with a quality slider (default 90), drag and drop, before/after sizes, single or ZIP download. Runs on a canvas in the browser. |
 | What is my IP | `/tools/what-is-my-ip` | Public IPv4 and IPv6, location, ISP, time zone and ASN, plus a lookup for any IP. |
 | Wheel of names | `/tools/wheel-of-names` | Fair random spins with `crypto.getRandomValues`, shuffle, A–Z sort, winners history, option to remove the winner. |
 | Text diff | `/tools/text-diff` | Character, word or line diff, inline or side by side, ignore case and whitespace, live word, character, line, sentence and paragraph counts. |
@@ -15,7 +16,7 @@ The interface is available in English and Vietnamese (`/vi/...`) and follows the
 
 ## Stack
 
-Next.js 16 (App Router), React 19, Tailwind CSS 4, next-intl, TypeScript, Vitest (unit and browser tests), Playwright (end-to-end tests). Libraries per tool: `qrcode`, `diff`, `js-beautify`, `marked` with `dompurify`.
+Next.js 16 (App Router), React 19, Tailwind CSS 4, next-intl, TypeScript, Vitest (unit and browser tests), Playwright (end-to-end tests). Libraries per tool: `qrcode`, `diff`, `js-beautify`, `marked` with `dompurify`, `fflate`.
 
 ## Getting started
 

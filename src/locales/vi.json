@@ -18,7 +18,9 @@
     "what_is_my_ip_name": "IP của tôi",
     "what_is_my_ip_description": "Xem địa chỉ IPv4, IPv6 công khai, vị trí và nhà mạng của bạn.",
     "qr_code_generator_name": "Tạo mã QR",
-    "qr_code_generator_description": "Tạo mã QR cho liên kết, WiFi, danh bạ và nhiều hơn, kèm màu sắc và logo."
+    "qr_code_generator_description": "Tạo mã QR cho liên kết, WiFi, danh bạ và nhiều hơn, kèm màu sắc và logo.",
+    "image_converter_name": "Chuyển PNG ↔ WebP",
+    "image_converter_description": "Chuyển đổi hàng loạt ảnh PNG, JPG và WebP ngay trên trình duyệt."
   },
   "HomePage": {
     "meta_title": "Tất cả công cụ",
@@ -237,6 +239,31 @@
     "history_title": "Mã QR gần đây",
     "history_empty": "Mã QR đã lưu sẽ hiện ở đây.",
     "clear_history": "Xoá"
+  },
+  "ImageConverterPage": {
+    "meta_title": "Chuyển đổi PNG ↔ WebP",
+    "meta_description": "Chuyển PNG và JPG sang WebP, hoặc WebP về PNG và JPG, hàng loạt. Ảnh được chuyển đổi trong trình duyệt và không tải lên máy chủ."
+  },
+  "ImageConverter": {
+    "format_label": "Chuyển sang",
+    "quality_label": "Chất lượng: {quality}",
+    "quality_lossless": "PNG là định dạng không mất dữ liệu",
+    "reconvert_button": "Chuyển lại",
+    "drop_title": "Kéo thả ảnh vào đây hoặc bấm để chọn",
+    "drop_hint": "PNG, JPG, WebP, GIF, BMP hoặc AVIF · tối đa {maxFiles} tệp, mỗi tệp {maxSize}",
+    "choose_files": "Chọn ảnh",
+    "rejected_files": "{count, plural, other {Đã bỏ qua # tệp}}: không phải ảnh, vượt dung lượng hoặc vượt số lượng tệp",
+    "results_title": "{count, plural, other {# ảnh}}",
+    "total_summary": "{before} → {after} ({change})",
+    "download_zip": "Tải tất cả (ZIP)",
+    "clear_button": "Xoá",
+    "status_converting": "Đang chuyển đổi…",
+    "status_unsupported": "Trình duyệt của bạn không tạo được định dạng này",
+    "status_failed": "Không đọc được tệp này dưới dạng ảnh",
+    "size_change": "{before} → {after} ({change}) · {width} × {height}",
+    "download_button": "Tải về",
+    "remove_file": "Xoá {name}",
+    "privacy_note": "Ảnh được chuyển đổi trên thiết bị của bạn và không bao giờ được tải lên."
   },
   "CopyButton": {
     "copy": "Sao chép",

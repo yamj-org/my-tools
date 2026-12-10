@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { Braces, Disc3, FileDiff, FilePen, Globe, QrCode } from 'lucide-react';
+import { Braces, Disc3, FileDiff, FilePen, Globe, ImageDown, QrCode } from 'lucide-react';
 
 type ToolDefinition = {
   /** Key used for translations in the `Tools` namespace. */
@@ -12,6 +12,7 @@ type ToolDefinition = {
 /** All tools in display order; drives the hub, the navigation and the sitemap. */
 export const TOOLS = [
   { id: 'qr_code_generator', slug: 'qr-code-generator', icon: QrCode },
+  { id: 'image_converter', slug: 'image-converter', icon: ImageDown },
   { id: 'what_is_my_ip', slug: 'what-is-my-ip', icon: Globe },
   { id: 'wheel_of_names', slug: 'wheel-of-names', icon: Disc3 },
   { id: 'text_diff', slug: 'text-diff', icon: FileDiff },
