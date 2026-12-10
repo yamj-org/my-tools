@@ -10,7 +10,9 @@
     "text_diff_name": "So sánh văn bản",
     "text_diff_description": "So sánh hai văn bản, tô sáng thay đổi và đếm số từ.",
     "markdown_editor_name": "Soạn Markdown",
-    "markdown_editor_description": "Viết Markdown với bản xem trước trực tiếp và xuất ra HTML."
+    "markdown_editor_description": "Viết Markdown với bản xem trước trực tiếp và xuất ra HTML.",
+    "js_beautify_name": "Làm đẹp mã JS",
+    "js_beautify_description": "Định dạng lại JavaScript, JSON, CSS và HTML bị rút gọn hoặc lộn xộn."
   },
   "HomePage": {
     "meta_title": "Tất cả công cụ",
@@ -82,6 +84,34 @@
     "download_html": ".html",
     "clear_button": "Xoá",
     "sample_document": "# Chào mừng đến với trình soạn Markdown\n\nViết ở bên trái và xem **bản xem trước** ở bên phải.\n\n## Tính năng\n\n- GitHub Flavored Markdown: bảng, danh sách việc và ~~gạch ngang~~\n- Sao chép kết quả dạng Markdown hoặc HTML\n- Bản nháp được lưu trong trình duyệt này\n\n- [x] Viết Markdown\n- [ ] Xuất tệp\n\n| Cú pháp | Kết quả |\n| --- | --- |\n| `**đậm**` | **đậm** |\n| `_nghiêng_` | _nghiêng_ |\n\n> Mẹo: chọn văn bản rồi dùng thanh công cụ.\n"
+  },
+  "JsBeautifyPage": {
+    "meta_title": "Làm đẹp mã JS, CSS và HTML",
+    "meta_description": "Định dạng lại JavaScript, JSON, CSS và HTML bị rút gọn hoặc lộn xộn theo kiểu thụt lề và dấu ngoặc bạn chọn."
+  },
+  "CodeBeautify": {
+    "language_label": "Ngôn ngữ",
+    "language_javascript": "JavaScript / JSON",
+    "language_css": "CSS",
+    "language_html": "HTML",
+    "indent_size_label": "Thụt lề",
+    "indent_spaces": "{count} dấu cách",
+    "indent_with_tabs": "Thụt lề bằng tab",
+    "brace_style_label": "Kiểu dấu ngoặc",
+    "brace_collapse": "Cùng dòng",
+    "brace_expand": "Dòng mới",
+    "brace_end_expand": "Mở rộng cuối",
+    "brace_preserve_inline": "Giữ nội dòng",
+    "wrap_label": "Ngắt dòng",
+    "wrap_none": "Không ngắt",
+    "wrap_chars": "Tại {count} ký tự",
+    "preserve_newlines": "Giữ dòng trống",
+    "input_label": "Mã nguồn",
+    "input_placeholder": "Dán mã của bạn vào đây",
+    "output_label": "Mã đã định dạng",
+    "beautify_button": "Làm đẹp",
+    "clear_button": "Xoá",
+    "shortcut_hint": "Ctrl + Enter để làm đẹp"
   },
   "CopyButton": {
     "copy": "Sao chép",

@@ -10,7 +10,9 @@
     "text_diff_name": "Text diff",
     "text_diff_description": "Compare two texts, highlight the changes and count words.",
     "markdown_editor_name": "Markdown editor",
-    "markdown_editor_description": "Write Markdown with a live preview and export it as HTML."
+    "markdown_editor_description": "Write Markdown with a live preview and export it as HTML.",
+    "js_beautify_name": "JS beautify",
+    "js_beautify_description": "Format messy or minified JavaScript, JSON, CSS and HTML."
   },
   "HomePage": {
     "meta_title": "All tools",
@@ -82,6 +84,34 @@
     "download_html": ".html",
     "clear_button": "Clear",
     "sample_document": "# Welcome to the Markdown editor\n\nWrite on the left and see the **preview** on the right.\n\n## Features\n\n- GitHub Flavored Markdown: tables, task lists and ~~strikethrough~~\n- Copy the result as Markdown or HTML\n- Your draft is saved in this browser\n\n- [x] Write Markdown\n- [ ] Export it\n\n| Shortcut | Result |\n| --- | --- |\n| `**bold**` | **bold** |\n| `_italic_` | _italic_ |\n\n> Tip: select text, then use the toolbar.\n"
+  },
+  "JsBeautifyPage": {
+    "meta_title": "JS, CSS and HTML beautifier",
+    "meta_description": "Format minified or messy JavaScript, JSON, CSS and HTML with your own indentation and brace style."
+  },
+  "CodeBeautify": {
+    "language_label": "Language",
+    "language_javascript": "JavaScript / JSON",
+    "language_css": "CSS",
+    "language_html": "HTML",
+    "indent_size_label": "Indentation",
+    "indent_spaces": "{count} spaces",
+    "indent_with_tabs": "Indent with tabs",
+    "brace_style_label": "Brace style",
+    "brace_collapse": "Same line",
+    "brace_expand": "New line",
+    "brace_end_expand": "End expand",
+    "brace_preserve_inline": "Keep inline",
+    "wrap_label": "Wrap lines",
+    "wrap_none": "Don't wrap",
+    "wrap_chars": "At {count} characters",
+    "preserve_newlines": "Keep blank lines",
+    "input_label": "Source code",
+    "input_placeholder": "Paste your code here",
+    "output_label": "Formatted code",
+    "beautify_button": "Beautify",
+    "clear_button": "Clear",
+    "shortcut_hint": "Ctrl + Enter to beautify"
   },
   "CopyButton": {
     "copy": "Copy",
