@@ -17,7 +17,7 @@
     "markdown_editor_description": "Write Markdown with a live preview and export it as HTML.",
     "js_beautify_name": "JS beautify",
     "js_beautify_description": "Format messy or minified JavaScript, JSON, CSS and HTML.",
-    "wheel_of_names_name": "Wheel of names",
+    "wheel_of_names_name": "Random Wheel",
     "wheel_of_names_description": "Spin a wheel to pick a random name, with a winners history.",
     "what_is_my_ip_name": "What is my IP",
     "what_is_my_ip_description": "See your public IPv4 and IPv6 address, location and ISP.",
@@ -28,7 +28,7 @@
   },
   "HomePage": {
     "meta_title": "All tools",
-    "meta_description": "Free browser tools: QR codes, IP lookup, wheel of names, code beautifier, Markdown editor and text diff.",
+    "meta_description": "Free browser tools: QR codes, IP lookup, Random Wheel, code beautifier, Markdown editor and text diff.",
     "title": "All tools",
     "description": "Everyday tools that run in your browser."
   },
@@ -126,7 +126,7 @@
     "shortcut_hint": "Ctrl + Enter to beautify"
   },
   "WheelOfNamesPage": {
-    "meta_title": "Wheel of names",
+    "meta_title": "Random Wheel",
     "meta_description": "Enter names, spin the wheel and get a fair random winner. Names and winners are saved in your browser."
   },
   "WheelOfNames": {

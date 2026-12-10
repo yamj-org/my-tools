@@ -6,7 +6,7 @@ const TOOL_PAGES = [
   { path: '/tools/qr-code-generator', title: 'QR code generator' },
   { path: '/tools/image-converter', title: 'PNG ↔ WebP converter' },
   { path: '/tools/what-is-my-ip', title: 'What is my IP address' },
-  { path: '/tools/wheel-of-names', title: 'Wheel of names' },
+  { path: '/tools/random-wheel', title: 'Random Wheel' },
   { path: '/tools/text-diff', title: 'Text diff and word count' },
   { path: '/tools/js-beautify', title: 'JS, CSS and HTML beautifier' },
   { path: '/tools/markdown-editor', title: 'Markdown editor' },
@@ -143,6 +143,15 @@ test.describe('Tools', () => {
       const download = await downloadPromise;
 
       expect(download.suggestedFilename()).toBe('favicon-32x32.webp');
+    });
+  });
+
+  test.describe('Redirects', () => {
+    test('sends the old Wheel of names address to Random Wheel', async ({ page }) => {
+      await page.goto('/vi/tools/wheel-of-names');
+
+      await expect(page).toHaveURL(/\/vi\/tools\/random-wheel$/u);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText('Vòng quay ngẫu nhiên');
     });
   });
 

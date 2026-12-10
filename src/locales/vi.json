@@ -17,7 +17,7 @@
     "markdown_editor_description": "Viết Markdown với bản xem trước trực tiếp và xuất ra HTML.",
     "js_beautify_name": "Làm đẹp mã JS",
     "js_beautify_description": "Định dạng lại JavaScript, JSON, CSS và HTML bị rút gọn hoặc lộn xộn.",
-    "wheel_of_names_name": "Vòng quay tên",
+    "wheel_of_names_name": "Vòng quay ngẫu nhiên",
     "wheel_of_names_description": "Quay vòng để chọn ngẫu nhiên một cái tên, kèm lịch sử người thắng.",
     "what_is_my_ip_name": "IP của tôi",
     "what_is_my_ip_description": "Xem địa chỉ IPv4, IPv6 công khai, vị trí và nhà mạng của bạn.",
@@ -28,7 +28,7 @@
   },
   "HomePage": {
     "meta_title": "Tất cả công cụ",
-    "meta_description": "Công cụ miễn phí trên trình duyệt: mã QR, tra cứu IP, vòng quay tên, làm đẹp mã, soạn Markdown và so sánh văn bản.",
+    "meta_description": "Công cụ miễn phí trên trình duyệt: mã QR, tra cứu IP, vòng quay ngẫu nhiên, làm đẹp mã, soạn Markdown và so sánh văn bản.",
     "title": "Tất cả công cụ",
     "description": "Công cụ hằng ngày chạy ngay trên trình duyệt của bạn."
   },
@@ -126,7 +126,7 @@
     "shortcut_hint": "Ctrl + Enter để làm đẹp"
   },
   "WheelOfNamesPage": {
-    "meta_title": "Vòng quay tên",
+    "meta_title": "Vòng quay ngẫu nhiên",
     "meta_description": "Nhập danh sách tên, quay vòng và chọn ngẫu nhiên công bằng. Tên và người thắng được lưu trong trình duyệt."
   },
   "WheelOfNames": {

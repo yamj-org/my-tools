@@ -9,6 +9,14 @@ const baseConfig: NextConfig = {
     position: 'bottom-right',
   },
   poweredByHeader: false,
+  // Keep links to the old Wheel of names address working.
+  // oxlint-disable-next-line eslint/require-await -- Next.js expects an async function here.
+  redirects: async () =>
+    ['', '/vi'].map((prefix) => ({
+      source: `${prefix}/tools/wheel-of-names`,
+      destination: `${prefix}/tools/random-wheel`,
+      permanent: true,
+    })),
   reactStrictMode: true,
   reactCompiler: process.env.NODE_ENV === 'production', // Keep the development environment fast
   experimental: {

@@ -12,7 +12,7 @@ const renderTool = async () =>
     </NextIntlClientProvider>,
   );
 
-describe('Wheel of names tool', () => {
+describe('Random Wheel tool', () => {
   beforeEach(() => {
     localStorage.clear();
   });

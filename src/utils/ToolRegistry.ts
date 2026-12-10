@@ -14,7 +14,7 @@ export const TOOLS = [
   { id: 'qr_code_generator', slug: 'qr-code-generator', icon: QrCode },
   { id: 'image_converter', slug: 'image-converter', icon: ImageDown },
   { id: 'what_is_my_ip', slug: 'what-is-my-ip', icon: Globe },
-  { id: 'wheel_of_names', slug: 'wheel-of-names', icon: Disc3 },
+  { id: 'wheel_of_names', slug: 'random-wheel', icon: Disc3 },
   { id: 'text_diff', slug: 'text-diff', icon: FileDiff },
   { id: 'js_beautify', slug: 'js-beautify', icon: Braces },
   { id: 'markdown_editor', slug: 'markdown-editor', icon: FilePen },
