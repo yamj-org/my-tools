@@ -11,6 +11,10 @@ export const useToolLabels = () => {
 
   const labels: Record<ToolId, { name: string; description: string }> = {
     text_diff: { name: t('text_diff_name'), description: t('text_diff_description') },
+    markdown_editor: {
+      name: t('markdown_editor_name'),
+      description: t('markdown_editor_description'),
+    },
   };
 
   return labels;

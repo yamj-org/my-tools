@@ -8,7 +8,9 @@
   },
   "Tools": {
     "text_diff_name": "Text diff",
-    "text_diff_description": "Compare two texts, highlight the changes and count words."
+    "text_diff_description": "Compare two texts, highlight the changes and count words.",
+    "markdown_editor_name": "Markdown editor",
+    "markdown_editor_description": "Write Markdown with a live preview and export it as HTML."
   },
   "HomePage": {
     "meta_title": "All tools",
@@ -51,6 +53,39 @@
     "paragraphs": "Paragraphs",
     "reading_time": "Reading time",
     "reading_time_value": "{minutes} min"
+  },
+  "MarkdownEditorPage": {
+    "meta_title": "Markdown editor",
+    "meta_description": "Write Markdown with a live preview, then copy or download it as Markdown or HTML. Drafts are saved in your browser."
+  },
+  "MarkdownEditor": {
+    "toolbar_label": "Formatting",
+    "toolbar_heading": "Heading",
+    "toolbar_bold": "Bold",
+    "toolbar_italic": "Italic",
+    "toolbar_strikethrough": "Strikethrough",
+    "toolbar_link": "Link",
+    "toolbar_code": "Inline code",
+    "toolbar_quote": "Quote",
+    "toolbar_bullet_list": "Bulleted list",
+    "toolbar_numbered_list": "Numbered list",
+    "layout_label": "Layout",
+    "layout_split": "Split",
+    "layout_editor": "Editor",
+    "layout_preview": "Preview",
+    "editor_label": "Markdown source",
+    "preview_label": "Preview",
+    "stats": "{words} words · {characters} characters · {lines} lines",
+    "copy_markdown": "Copy Markdown",
+    "copy_html": "Copy HTML",
+    "download_markdown": ".md",
+    "download_html": ".html",
+    "clear_button": "Clear",
+    "sample_document": "# Welcome to the Markdown editor\n\nWrite on the left and see the **preview** on the right.\n\n## Features\n\n- GitHub Flavored Markdown: tables, task lists and ~~strikethrough~~\n- Copy the result as Markdown or HTML\n- Your draft is saved in this browser\n\n- [x] Write Markdown\n- [ ] Export it\n\n| Shortcut | Result |\n| --- | --- |\n| `**bold**` | **bold** |\n| `_italic_` | _italic_ |\n\n> Tip: select text, then use the toolbar.\n"
+  },
+  "CopyButton": {
+    "copy": "Copy",
+    "copied": "Copied"
   },
   "LocaleSwitcher": {
     "change_language": "Change language"

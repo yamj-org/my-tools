@@ -8,7 +8,11 @@ const config: KnipConfig = {
     entry: ['tests/**/*.@(integ|e2e).ts'],
   },
   compilers: {
-    css: (text: string) => [...text.matchAll(/(?<=@)import[^;]+/gu)].join('\n'),
+    // Treat both `@import` and Tailwind `@plugin` as imports
+    css: (text: string) =>
+      [...text.matchAll(/@(?:import|plugin)\s+([^;]+)/gu)]
+        .map((match) => `import ${match[1]}`)
+        .join('\n'),
   },
   treatConfigHintsAsErrors: true,
 };

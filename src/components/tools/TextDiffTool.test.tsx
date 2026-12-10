@@ -5,8 +5,8 @@ import { page } from 'vitest/browser';
 import messages from '@/locales/en.json';
 import { TextDiffTool } from './TextDiffTool';
 
-const renderTool =  async () =>
-  render(
+const renderTool = async () =>
+  await render(
     <NextIntlClientProvider locale="en" messages={messages}>
       <TextDiffTool />
     </NextIntlClientProvider>,

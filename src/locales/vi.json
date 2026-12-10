@@ -8,7 +8,9 @@
   },
   "Tools": {
     "text_diff_name": "So sánh văn bản",
-    "text_diff_description": "So sánh hai văn bản, tô sáng thay đổi và đếm số từ."
+    "text_diff_description": "So sánh hai văn bản, tô sáng thay đổi và đếm số từ.",
+    "markdown_editor_name": "Soạn Markdown",
+    "markdown_editor_description": "Viết Markdown với bản xem trước trực tiếp và xuất ra HTML."
   },
   "HomePage": {
     "meta_title": "Tất cả công cụ",
@@ -51,6 +53,39 @@
     "paragraphs": "Đoạn",
     "reading_time": "Thời gian đọc",
     "reading_time_value": "{minutes} phút"
+  },
+  "MarkdownEditorPage": {
+    "meta_title": "Trình soạn Markdown",
+    "meta_description": "Viết Markdown với bản xem trước trực tiếp, rồi sao chép hoặc tải xuống dạng Markdown hay HTML. Bản nháp được lưu trong trình duyệt."
+  },
+  "MarkdownEditor": {
+    "toolbar_label": "Định dạng",
+    "toolbar_heading": "Tiêu đề",
+    "toolbar_bold": "In đậm",
+    "toolbar_italic": "In nghiêng",
+    "toolbar_strikethrough": "Gạch ngang",
+    "toolbar_link": "Liên kết",
+    "toolbar_code": "Mã nội dòng",
+    "toolbar_quote": "Trích dẫn",
+    "toolbar_bullet_list": "Danh sách dấu đầu dòng",
+    "toolbar_numbered_list": "Danh sách đánh số",
+    "layout_label": "Bố cục",
+    "layout_split": "Chia đôi",
+    "layout_editor": "Soạn thảo",
+    "layout_preview": "Xem trước",
+    "editor_label": "Mã nguồn Markdown",
+    "preview_label": "Xem trước",
+    "stats": "{words} từ · {characters} ký tự · {lines} dòng",
+    "copy_markdown": "Sao chép Markdown",
+    "copy_html": "Sao chép HTML",
+    "download_markdown": ".md",
+    "download_html": ".html",
+    "clear_button": "Xoá",
+    "sample_document": "# Chào mừng đến với trình soạn Markdown\n\nViết ở bên trái và xem **bản xem trước** ở bên phải.\n\n## Tính năng\n\n- GitHub Flavored Markdown: bảng, danh sách việc và ~~gạch ngang~~\n- Sao chép kết quả dạng Markdown hoặc HTML\n- Bản nháp được lưu trong trình duyệt này\n\n- [x] Viết Markdown\n- [ ] Xuất tệp\n\n| Cú pháp | Kết quả |\n| --- | --- |\n| `**đậm**` | **đậm** |\n| `_nghiêng_` | _nghiêng_ |\n\n> Mẹo: chọn văn bản rồi dùng thanh công cụ.\n"
+  },
+  "CopyButton": {
+    "copy": "Sao chép",
+    "copied": "Đã chép"
   },
   "LocaleSwitcher": {
     "change_language": "Đổi ngôn ngữ"
