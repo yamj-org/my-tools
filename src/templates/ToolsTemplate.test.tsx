@@ -37,7 +37,7 @@ describe('Tools template', () => {
     await expect.element(page.getByRole('main')).toHaveTextContent('Tool content');
   });
 
-  it('links to nextjs-boilerplate.com in the footer', async () => {
+  it('links to github.com/nguyenduc2710 in the footer', async () => {
     await render(
       <NextIntlClientProvider locale="en" messages={messages}>
         <ToolsTemplate nav={null}>{null}</ToolsTemplate>
@@ -46,6 +46,6 @@ describe('Tools template', () => {
 
     const copyrightLink = page.getByText(/© /u).getByRole('link');
 
-    await expect.element(copyrightLink).toHaveAttribute('href', 'https://nextjs-boilerplate.com');
+    await expect.element(copyrightLink).toHaveAttribute('href', 'https://github.com/nguyenduc2710');
   });
 });

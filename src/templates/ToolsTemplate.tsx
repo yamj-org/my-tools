@@ -38,8 +38,8 @@ export const ToolsTemplate = (props: {
           year: new Date().getFullYear(),
           name: AppConfig.name,
           author: () => (
-            <a href="https://nextjs-boilerplate.com" className="text-blue-600 hover:underline">
-              Next.js Boilerplate
+            <a href="https://github.com/nguyenduc2710" className="text-blue-600 hover:underline">
+              Nguyen Duc
             </a>
           ),
         })}

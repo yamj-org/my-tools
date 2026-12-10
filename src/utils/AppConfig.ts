@@ -5,7 +5,7 @@ const localePrefix: LocalePrefixMode = 'as-needed';
 
 /** Centralized application configuration */
 export const AppConfig = {
-  name: 'MyToolkits',
+  name: `Nguyen Duc's Toolkits`,
   i18n: {
     locales: ['en', 'vi'],
     defaultLocale: 'en',
