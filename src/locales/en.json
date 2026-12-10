@@ -1,10 +1,14 @@
 {
   "ToolsTemplate": {
-    "footer_text": "© {year} {name}. Made with <author></author>.",
+    "footer_text": "© {year} {name}. Made by <author></author>.",
     "main_navigation_label": "Main navigation"
   },
   "ToolNav": {
-    "all_tools_link": "All tools"
+    "all_tools_link": "All tools",
+    "reorder_hint": "Drag a tool, or press Alt with an arrow key, to change its position.",
+    "moved_announcement": "{name} moved to position {position} of {total}",
+    "reset_order_button": "Reset order",
+    "reset_announcement": "Tool order reset"
   },
   "Tools": {
     "text_diff_name": "Text diff",

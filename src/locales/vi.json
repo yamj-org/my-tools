@@ -1,10 +1,14 @@
 {
   "ToolsTemplate": {
-    "footer_text": "© {year} {name}. Xây dựng với <author></author>.",
+    "footer_text": "© {year} {name}. Xây dựng bởi <author></author>.",
     "main_navigation_label": "Điều hướng chính"
   },
   "ToolNav": {
-    "all_tools_link": "Tất cả công cụ"
+    "all_tools_link": "Tất cả công cụ",
+    "reorder_hint": "Kéo một công cụ, hoặc nhấn Alt cùng phím mũi tên, để đổi vị trí.",
+    "moved_announcement": "Đã chuyển {name} đến vị trí {position} trên {total}",
+    "reset_order_button": "Khôi phục thứ tự",
+    "reset_announcement": "Đã khôi phục thứ tự công cụ"
   },
   "Tools": {
     "text_diff_name": "So sánh văn bản",

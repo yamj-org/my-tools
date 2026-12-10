@@ -1,4 +1,6 @@
+import type { Page } from '@playwright/test';
 import { expect, test } from '@playwright/test';
+import { AppConfig } from '@/utils/AppConfig';
 
 const TOOL_PAGES = [
   { path: '/tools/qr-code-generator', title: 'QR code generator' },
@@ -9,6 +11,9 @@ const TOOL_PAGES = [
   { path: '/tools/js-beautify', title: 'JS, CSS and HTML beautifier' },
   { path: '/tools/markdown-editor', title: 'Markdown editor' },
 ];
+
+const sidebarLinks = (page: Page) =>
+  page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link');
 
 test.describe('Tools', () => {
   test.describe('Hub', () => {
@@ -31,13 +36,55 @@ test.describe('Tools', () => {
     });
   });
 
+  test.describe('Sidebar order', () => {
+    test('moves a tool by drag and drop and keeps it after reload', async ({ page }) => {
+      await page.goto('/');
+      const links = sidebarLinks(page);
+
+      await links
+        .filter({ hasText: 'Markdown editor' })
+        .dragTo(links.filter({ hasText: 'QR code generator' }));
+
+      await expect(links.nth(1)).toHaveText('Markdown editor');
+      await expect(links.nth(2)).toHaveText('QR code generator');
+
+      await page.reload();
+
+      await expect(links.nth(1)).toHaveText('Markdown editor');
+    });
+
+    test('moves a tool with Alt and an arrow key', async ({ page }) => {
+      await page.goto('/');
+      const links = sidebarLinks(page);
+
+      await links.filter({ hasText: 'QR code generator' }).focus();
+      await page.keyboard.press('Alt+ArrowDown');
+
+      await expect(links.nth(1)).toHaveText('PNG ↔ WebP converter');
+      await expect(links.nth(2)).toHaveText('QR code generator');
+      await expect(links.nth(2)).toBeFocused();
+    });
+
+    test('restores the default order', async ({ page }) => {
+      await page.goto('/');
+      const links = sidebarLinks(page);
+
+      await links.filter({ hasText: 'QR code generator' }).focus();
+      await page.keyboard.press('Alt+ArrowDown');
+      await page.getByRole('button', { name: 'Reset order' }).click();
+
+      await expect(links.nth(1)).toHaveText('QR code generator');
+      await expect(page.getByRole('button', { name: 'Reset order' })).toBeHidden();
+    });
+  });
+
   test.describe('Tool pages', () => {
     for (const tool of TOOL_PAGES) {
       test(`renders the ${tool.title} page`, async ({ page }) => {
         await page.goto(tool.path);
 
         await expect(page.getByRole('heading', { level: 1 })).toHaveText(tool.title);
-        await expect(page).toHaveTitle(`${tool.title} | MyToolkits`);
+        await expect(page).toHaveTitle(`${tool.title} | ${AppConfig.name}`);
       });
     }
   });
