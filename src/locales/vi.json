@@ -1,16 +1,56 @@
 {
-  "RootLayout": {
-    "home_link": "Trang chủ"
-  },
-  "BaseTemplate": {
-    "description": "Công cụ hằng ngày ở một nơi",
+  "ToolsTemplate": {
     "footer_text": "© {year} {name}. Xây dựng với <author></author>.",
     "main_navigation_label": "Điều hướng chính"
   },
+  "ToolNav": {
+    "all_tools_link": "Tất cả công cụ"
+  },
+  "Tools": {
+    "text_diff_name": "So sánh văn bản",
+    "text_diff_description": "So sánh hai văn bản, tô sáng thay đổi và đếm số từ."
+  },
   "HomePage": {
-    "meta_title": "MyToolkits",
+    "meta_title": "Tất cả công cụ",
     "meta_description": "Công cụ miễn phí trên trình duyệt: mã QR, tra cứu IP, vòng quay tên, làm đẹp mã, soạn Markdown và so sánh văn bản.",
-    "title": "Tất cả công cụ"
+    "title": "Tất cả công cụ",
+    "description": "Công cụ hằng ngày chạy ngay trên trình duyệt của bạn."
+  },
+  "TextDiffPage": {
+    "meta_title": "So sánh văn bản và đếm từ",
+    "meta_description": "So sánh hai văn bản theo ký tự, từ hoặc dòng và đếm số từ, ký tự, dòng. Văn bản của bạn không rời khỏi trình duyệt."
+  },
+  "TextDiff": {
+    "old_text_label": "Văn bản gốc",
+    "old_text_placeholder": "Dán văn bản gốc",
+    "new_text_label": "Văn bản đã sửa",
+    "new_text_placeholder": "Dán văn bản đã sửa",
+    "mode_label": "So sánh theo",
+    "mode_chars": "Ký tự",
+    "mode_words": "Từ",
+    "mode_lines": "Dòng",
+    "view_label": "Hiển thị",
+    "view_inline": "Gộp",
+    "view_split": "Song song",
+    "ignore_case": "Bỏ qua hoa thường",
+    "ignore_whitespace": "Bỏ qua khoảng trắng",
+    "swap_button": "Đảo",
+    "clear_button": "Xoá",
+    "result_title": "Khác biệt",
+    "added_count": "{count} thêm",
+    "removed_count": "{count} xoá",
+    "identical": "Hai văn bản giống nhau.",
+    "empty_hint": "Dán văn bản vào cả hai ô để xem khác biệt."
+  },
+  "TextStats": {
+    "words": "Từ",
+    "characters": "Ký tự",
+    "characters_no_spaces": "Không khoảng trắng",
+    "lines": "Dòng",
+    "sentences": "Câu",
+    "paragraphs": "Đoạn",
+    "reading_time": "Thời gian đọc",
+    "reading_time_value": "{minutes} phút"
   },
   "LocaleSwitcher": {
     "change_language": "Đổi ngôn ngữ"

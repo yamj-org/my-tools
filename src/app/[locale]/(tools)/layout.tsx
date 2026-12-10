@@ -1,7 +1,7 @@
-import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
 import { LocaleSwitcher } from '@/components/LocaleSwitcher';
-import { Link } from '@/libs/I18nNavigation';
-import { BaseTemplate } from '@/templates/BaseTemplate';
+import { ToolNav } from '@/components/ToolNav';
+import { ToolsTemplate } from '@/templates/ToolsTemplate';
 
 export default async function Layout(props: {
   children: React.ReactNode;
@@ -9,27 +9,10 @@ export default async function Layout(props: {
 }) {
   const { locale } = await props.params;
   setRequestLocale(locale);
-  const t = await getTranslations({
-    locale,
-    namespace: 'RootLayout',
-  });
 
   return (
-    <BaseTemplate
-      leftNav={
-        <li>
-          <Link href="/" className="border-none text-gray-700 hover:text-gray-900">
-            {t('home_link')}
-          </Link>
-        </li>
-      }
-      rightNav={
-        <li>
-          <LocaleSwitcher />
-        </li>
-      }
-    >
-      <div className="py-5">{props.children}</div>
-    </BaseTemplate>
+    <ToolsTemplate nav={<ToolNav />} headerActions={<LocaleSwitcher />}>
+      {props.children}
+    </ToolsTemplate>
   );
 }

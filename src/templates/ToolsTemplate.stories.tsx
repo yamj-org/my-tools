@@ -1,11 +1,11 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 import { NextIntlClientProvider } from 'next-intl';
 import messages from '@/locales/en.json';
-import { BaseTemplate } from './BaseTemplate';
+import { ToolsTemplate } from './ToolsTemplate';
 
 const meta = {
-  title: 'Example/BaseTemplate',
-  component: BaseTemplate,
+  title: 'Templates/ToolsTemplate',
+  component: ToolsTemplate,
   parameters: {
     layout: 'fullscreen',
     nextjs: {
@@ -20,26 +20,19 @@ const meta = {
       </NextIntlClientProvider>
     ),
   ],
-} satisfies Meta<typeof BaseTemplate>;
+} satisfies Meta<typeof ToolsTemplate>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const BaseWithReactComponent: Story = {
+export const WithNavigation: Story = {
   args: {
-    children: <div>Children node</div>,
-    leftNav: (
-      <>
-        <li>Link 1</li>
-        <li>Link 2</li>
-      </>
+    nav: (
+      <ul>
+        <li>Tool 1</li>
+        <li>Tool 2</li>
+      </ul>
     ),
-  },
-};
-
-export const BaseWithString: Story = {
-  args: {
-    ...BaseWithReactComponent.args,
-    children: 'String',
+    children: <div>Tool content</div>,
   },
 };

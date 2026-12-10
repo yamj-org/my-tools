@@ -1,0 +1,17 @@
+import { useTranslations } from 'next-intl';
+import type { ToolId } from '@/utils/ToolRegistry';
+
+/**
+ * Returns the translated name and description of every tool.
+ * Keys are spelled out so the i18n checker can track them.
+ * @returns The labels, keyed by tool id.
+ */
+export const useToolLabels = () => {
+  const t = useTranslations('Tools');
+
+  const labels: Record<ToolId, { name: string; description: string }> = {
+    text_diff: { name: t('text_diff_name'), description: t('text_diff_description') },
+  };
+
+  return labels;
+};

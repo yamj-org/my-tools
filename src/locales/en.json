@@ -1,16 +1,56 @@
 {
-  "RootLayout": {
-    "home_link": "Home"
-  },
-  "BaseTemplate": {
-    "description": "Everyday tools in one place",
+  "ToolsTemplate": {
     "footer_text": "© {year} {name}. Made with <author></author>.",
     "main_navigation_label": "Main navigation"
   },
+  "ToolNav": {
+    "all_tools_link": "All tools"
+  },
+  "Tools": {
+    "text_diff_name": "Text diff",
+    "text_diff_description": "Compare two texts, highlight the changes and count words."
+  },
   "HomePage": {
-    "meta_title": "MyToolkits",
+    "meta_title": "All tools",
     "meta_description": "Free browser tools: QR codes, IP lookup, wheel of names, code beautifier, Markdown editor and text diff.",
-    "title": "All tools"
+    "title": "All tools",
+    "description": "Everyday tools that run in your browser."
+  },
+  "TextDiffPage": {
+    "meta_title": "Text diff and word count",
+    "meta_description": "Compare two texts by character, word or line and count words, characters and lines. Your text never leaves the browser."
+  },
+  "TextDiff": {
+    "old_text_label": "Original text",
+    "old_text_placeholder": "Paste the original text",
+    "new_text_label": "Changed text",
+    "new_text_placeholder": "Paste the changed text",
+    "mode_label": "Compare by",
+    "mode_chars": "Characters",
+    "mode_words": "Words",
+    "mode_lines": "Lines",
+    "view_label": "View",
+    "view_inline": "Inline",
+    "view_split": "Side by side",
+    "ignore_case": "Ignore case",
+    "ignore_whitespace": "Ignore whitespace",
+    "swap_button": "Swap",
+    "clear_button": "Clear",
+    "result_title": "Differences",
+    "added_count": "{count} added",
+    "removed_count": "{count} removed",
+    "identical": "The texts are identical.",
+    "empty_hint": "Paste text in both boxes to see the differences."
+  },
+  "TextStats": {
+    "words": "Words",
+    "characters": "Characters",
+    "characters_no_spaces": "No spaces",
+    "lines": "Lines",
+    "sentences": "Sentences",
+    "paragraphs": "Paragraphs",
+    "reading_time": "Reading time",
+    "reading_time_value": "{minutes} min"
   },
   "LocaleSwitcher": {
     "change_language": "Change language"

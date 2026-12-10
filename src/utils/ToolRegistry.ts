@@ -1,0 +1,24 @@
+import type { LucideIcon } from 'lucide-react';
+import { FileDiff } from 'lucide-react';
+
+type ToolDefinition = {
+  /** Key used for translations in the `Tools` namespace. */
+  id: string;
+  /** URL segment under `/tools/`. */
+  slug: string;
+  icon: LucideIcon;
+};
+
+/** All tools in display order; drives the hub, the navigation and the sitemap. */
+export const TOOLS = [
+  { id: 'text_diff', slug: 'text-diff', icon: FileDiff },
+] as const satisfies readonly ToolDefinition[];
+
+export type ToolId = (typeof TOOLS)[number]['id'];
+
+/**
+ * Builds the application path of a tool.
+ * @param slug The tool slug.
+ * @returns The path, without locale prefix.
+ */
+export const getToolPath = (slug: string) => `/tools/${slug}`;
