@@ -3,7 +3,7 @@
   "author": "nhhd (https://github.com/nguyenduc2710)",
   "type": "module",
   "scripts": {
-    "dev:spotlight": "npx @spotlightjs/spotlight",
+    "dev:spotlight": "spotlight",
     "dev:next": "next dev",
     "dev": "run-p dev:*",
     "build-local": "next build",
@@ -76,6 +76,7 @@
     "tailwindcss": "4.3.3",
     "typescript": "7.0.2",
     "ultracite": "7.10.5",
+    "vite": "8.2.1",
     "vitest": "4.1.10",
     "vitest-browser-react": "2.2.0"
   },
@@ -100,6 +101,7 @@
   "engines": {
     "node": ">=24"
   },
+  "packageManager": "pnpm@12.4.2",
   "postcss": {
     "plugins": {
       "@tailwindcss/postcss": {}

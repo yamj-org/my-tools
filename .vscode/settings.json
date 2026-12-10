@@ -1,8 +1,9 @@
 {
   "editor.tabSize": 2,
   "editor.detectIndentation": false,
+  "npm.packageManager": "pnpm",
   "search.exclude": {
-    "package-lock.json": true
+    "pnpm-lock.yaml": true
   },
 
   // TypeScript

@@ -20,11 +20,11 @@ Next.js 16 (App Router), React 19, Tailwind CSS 4, next-intl, TypeScript, Vitest
 
 ## Getting started
 
-Requires Node.js 24 or later.
+Requires Node.js 24 or later and [pnpm](https://pnpm.io) 12.
 
 ```shell
-npm install
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
 Open http://localhost:3000.
@@ -33,14 +33,14 @@ Open http://localhost:3000.
 
 | Script | Purpose |
 | --- | --- |
-| `npm run dev` | Development server |
-| `npm run build-local` | Production build |
-| `npm run lint` | Lint, format and type-aware checks |
-| `npm run check:types` | TypeScript |
-| `npm run check:deps` | Unused files, exports and dependencies (knip) |
-| `npm run check:i18n` | Missing or unused translations |
-| `npm run test` | Unit and browser component tests |
-| `npm run test:e2e` | Playwright end-to-end tests |
+| `pnpm run dev` | Development server |
+| `pnpm run build-local` | Production build |
+| `pnpm run lint` | Lint, format and type-aware checks |
+| `pnpm run check:types` | TypeScript |
+| `pnpm run check:deps` | Unused files, exports and dependencies (knip) |
+| `pnpm run check:i18n` | Missing or unused translations |
+| `pnpm run test` | Unit and browser component tests |
+| `pnpm run test:e2e` | Playwright end-to-end tests |
 
 ## Environment variables
 
