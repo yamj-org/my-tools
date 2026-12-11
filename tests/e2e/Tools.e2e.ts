@@ -17,17 +17,19 @@ const sidebarLinks = (page: Page) =>
 
 test.describe('Tools', () => {
   test.describe('Hub', () => {
-    test('lists every tool as a card', async ({ page }) => {
+    test('lists every tool in the tools section', async ({ page }) => {
       await page.goto('/');
 
-      await expect(page.getByRole('main').getByRole('link')).toHaveCount(TOOL_PAGES.length);
+      await expect(
+        page.getByRole('region', { name: 'Seven tools in one place' }).getByRole('link'),
+      ).toHaveCount(TOOL_PAGES.length);
     });
 
-    test('opens a tool from the sidebar', async ({ page }) => {
+    test('opens a tool from the hub', async ({ page }) => {
       await page.goto('/');
 
       await page
-        .getByRole('navigation', { name: 'Main navigation' })
+        .getByRole('region', { name: 'Seven tools in one place' })
         .getByRole('link', { name: 'Text diff' })
         .click();
 
@@ -38,7 +40,7 @@ test.describe('Tools', () => {
 
   test.describe('Sidebar order', () => {
     test('moves a tool by drag and drop and keeps it after reload', async ({ page }) => {
-      await page.goto('/');
+      await page.goto('/tools/qr-code-generator');
       const links = sidebarLinks(page);
 
       await links
@@ -54,7 +56,7 @@ test.describe('Tools', () => {
     });
 
     test('moves a tool with Alt and an arrow key', async ({ page }) => {
-      await page.goto('/');
+      await page.goto('/tools/qr-code-generator');
       const links = sidebarLinks(page);
 
       await links.filter({ hasText: 'QR code generator' }).focus();
@@ -66,7 +68,7 @@ test.describe('Tools', () => {
     });
 
     test('restores the default order', async ({ page }) => {
-      await page.goto('/');
+      await page.goto('/tools/qr-code-generator');
       const links = sidebarLinks(page);
 
       await links.filter({ hasText: 'QR code generator' }).focus();

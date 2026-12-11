@@ -13,7 +13,7 @@ export const SegmentedControl = <T extends string>(props: {
       {props.options.map((option) => (
         <label
           key={option.value}
-          className="cursor-pointer rounded-md px-3 py-1 text-sm text-zinc-600 transition-colors has-checked:bg-white has-checked:text-zinc-900 has-checked:shadow-sm has-focus-visible:ring-2 has-focus-visible:ring-blue-500 dark:text-zinc-400 dark:has-checked:bg-zinc-700 dark:has-checked:text-zinc-50"
+          className="cursor-pointer rounded-md px-3 py-1.5 text-sm text-zinc-600 transition-colors hover:text-zinc-950 has-checked:bg-white has-checked:font-medium has-checked:text-zinc-950 has-checked:shadow-sm has-focus-visible:ring-2 has-focus-visible:ring-blue-500 dark:text-zinc-400 dark:hover:text-zinc-50 dark:has-checked:bg-zinc-800 dark:has-checked:text-zinc-50 dark:has-focus-visible:ring-blue-300"
         >
           <input
             type="radio"

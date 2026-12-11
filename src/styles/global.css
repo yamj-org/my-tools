@@ -1,8 +1,70 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
 
+/*
+ * Design tokens for the tool screens (the home page loads its own kit from public/assets).
+ * Palette "forest and lime": a green-tinted neutral ramp and one accent.
+ * The `zinc` and `blue` ramps are remapped on purpose, so every existing utility
+ * (text-zinc-500, bg-blue-600, ...) draws in this palette: zinc is the neutral ink and ground,
+ * blue is the accent. Use them as neutral and accent, never for literal grey or blue.
+ */
+@theme {
+  --font-sans: var(--font-onest), ui-sans-serif, system-ui, sans-serif;
+  --font-mono:
+    var(--font-jetbrains-mono), ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --color-white: #ffffff;
+  --color-zinc-50: #f6f7f4;
+  --color-zinc-100: #eceee9;
+  --color-zinc-200: #dde1da;
+  --color-zinc-300: #c4cbc1;
+  --color-zinc-400: #9aa39a;
+  --color-zinc-500: #626d62;
+  --color-zinc-600: #4f5a4f;
+  --color-zinc-700: #384438;
+  --color-zinc-800: #233423;
+  --color-zinc-900: #162a17;
+  --color-zinc-950: #0f1f10;
+
+  --color-blue-50: #eef6e6;
+  --color-blue-100: #dff0cc;
+  --color-blue-200: #d6f5b6;
+  --color-blue-300: #c6f19d;
+  --color-blue-400: #a3d374;
+  --color-blue-500: #4f8a2b;
+  --color-blue-600: #2b5a1a;
+  --color-blue-700: #1f4512;
+  --color-blue-800: #183618;
+  --color-blue-900: #142d15;
+  --color-blue-950: #1d3a1e;
+}
+
+/* On the dark ground the quiet text steps up, so labels and hints keep 4.5:1. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-zinc-500: #939d93;
+  }
+}
+
 @layer base {
   body {
-    @apply bg-white text-zinc-800 antialiased dark:bg-zinc-950 dark:text-zinc-200;
+    @apply bg-zinc-50 font-sans text-zinc-800 antialiased dark:bg-zinc-950 dark:text-zinc-200;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-blue-500);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :focus-visible {
+      outline-color: var(--color-blue-300);
+    }
   }
 }

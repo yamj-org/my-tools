@@ -12,9 +12,10 @@ import { getToolPath, TOOLS } from '@/utils/ToolRegistry';
 
 const itemClassName = [
   'flex shrink-0 items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors',
-  'text-zinc-600 hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-900',
-  'aria-[current=page]:bg-blue-50 aria-[current=page]:text-blue-700',
-  'dark:aria-[current=page]:bg-blue-950 dark:aria-[current=page]:text-blue-300',
+  'text-zinc-600 hover:bg-zinc-100 hover:text-zinc-950 dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-50',
+  'aria-[current=page]:bg-white aria-[current=page]:text-zinc-950 aria-[current=page]:shadow-[inset_0_0_0_1px_var(--color-zinc-200)]',
+  'dark:aria-[current=page]:bg-zinc-900 dark:aria-[current=page]:text-zinc-50 dark:aria-[current=page]:shadow-[inset_0_0_0_1px_var(--color-zinc-800)]',
+  '[&>svg:first-child]:text-zinc-500 aria-[current=page]:[&>svg:first-child]:text-blue-600 dark:aria-[current=page]:[&>svg:first-child]:text-blue-300',
 ].join(' ');
 
 const KEY_OFFSETS: Record<string, number> = {

@@ -138,7 +138,7 @@ const IpDetails = (props: { query: string }) => {
           href={`https://www.openstreetmap.org/?mlat=${geo.latitude}&mlon=${geo.longitude}#map=10/${geo.latitude}/${geo.longitude}`}
           target="_blank"
           rel="noreferrer noopener"
-          className="mt-4 inline-flex items-center gap-1 text-sm text-blue-600 hover:underline"
+          className="mt-4 inline-flex items-center gap-1 text-sm text-blue-600 underline-offset-4 hover:underline dark:text-blue-300"
         >
           <MapPin className="size-4" aria-hidden />
           {t('view_map')}
