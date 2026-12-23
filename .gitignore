@@ -63,6 +63,3 @@ build-archive.log
 
 # vitest browser attachments
 /.vitest-attachments
-
-# tasteskill working files (gate state, deal history, check output)
-/.taste-skill

@@ -177,7 +177,7 @@ export const ImageConverterTool = () => {
             type="range"
             min={1}
             max={100}
-            className="w-full accent-blue-600 disabled:opacity-40 dark:accent-blue-300"
+            className="w-full accent-blue-600 disabled:opacity-40"
             value={quality}
             disabled={outputFormat === 'png'}
             onChange={(event) => {
@@ -196,7 +196,7 @@ export const ImageConverterTool = () => {
       <div
         className={`relative flex flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed px-6 py-10 text-center transition-colors has-focus-visible:ring-2 has-focus-visible:ring-blue-500 ${dragging ? 'border-blue-500 bg-blue-50 dark:bg-blue-950' : 'border-zinc-300 hover:border-blue-400 dark:border-zinc-700'}`}
       >
-        <ImageUp className="size-8 text-blue-600 dark:text-blue-300" aria-hidden />
+        <ImageUp className="size-8 text-blue-600" aria-hidden />
         <span className="font-medium text-zinc-900 dark:text-zinc-50">{t('drop_title')}</span>
         <span className="text-sm text-zinc-500">
           {t('drop_hint', { maxFiles: MAX_FILES, maxSize: formatSize(MAX_FILE_BYTES) })}

@@ -174,7 +174,7 @@ export const QrCodeTool = () => {
             {QR_TYPES.map((option) => (
               <label
                 key={option}
-                className="cursor-pointer rounded-full border border-zinc-300 px-3 py-1 text-sm text-zinc-700 transition-colors has-checked:border-blue-600 has-checked:bg-blue-600 has-checked:text-white has-focus-visible:ring-2 has-focus-visible:ring-blue-500 dark:border-zinc-700 dark:text-zinc-300 dark:has-checked:border-blue-300 dark:has-checked:bg-blue-300 dark:has-checked:text-zinc-950"
+                className="cursor-pointer rounded-full border border-zinc-300 px-3 py-1 text-sm text-zinc-700 transition-colors has-checked:border-blue-600 has-checked:bg-blue-600 has-checked:text-white has-focus-visible:ring-2 has-focus-visible:ring-blue-500 dark:border-zinc-700 dark:text-zinc-300"
               >
                 <input
                   type="radio"
@@ -259,7 +259,7 @@ export const QrCodeTool = () => {
               type="range"
               min={0}
               max={10}
-              className="w-full accent-blue-600 dark:accent-blue-300"
+              className="w-full accent-blue-600"
               value={margin}
               onChange={(event) => {
                 setMargin(Number(event.target.value));

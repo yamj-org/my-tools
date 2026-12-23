@@ -3,7 +3,6 @@ import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/libs/I18nRouting';
-import { fontVariables } from '@/styles/Fonts';
 import { AppConfig } from '@/utils/AppConfig';
 import '@/styles/global.css';
 
@@ -39,10 +38,6 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f6f7f4' },
-    { media: '(prefers-color-scheme: dark)', color: '#0f1f10' },
-  ],
 };
 
 export function generateStaticParams() {
@@ -62,7 +57,7 @@ export default async function RootLayout(props: {
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} className={fontVariables}>
+    <html lang={locale}>
       <body>
         <NextIntlClientProvider>{props.children}</NextIntlClientProvider>
       </body>

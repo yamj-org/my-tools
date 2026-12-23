@@ -7,9 +7,7 @@ test.describe('Sanity', () => {
     test('displays the homepage', async ({ page }) => {
       await page.goto('/');
 
-      await expect(
-        page.getByRole('heading', { level: 1, name: '7 small tools for your browser' }),
-      ).toBeVisible();
+      await expect(page.getByRole('heading', { name: 'All tools' })).toBeVisible();
     });
   });
 });
