@@ -70,7 +70,7 @@ export const ToolNav = () => {
             aria-current={pathname === '/' ? 'page' : undefined}
             className={itemClassName}
           >
-            <LayoutGrid className="size-4" aria-hidden />
+            <LayoutGrid className="size-4 shrink-0" aria-hidden />
             {t('all_tools_link')}
           </Link>
         </li>
@@ -130,7 +130,7 @@ export const ToolNav = () => {
                   }
                 }}
               >
-                <Icon className="size-4" aria-hidden />
+                <Icon className="size-4 shrink-0" aria-hidden />
                 {labels[tool.id].name}
                 <GripVertical
                   className="ml-auto hidden size-4 cursor-grab text-zinc-400 opacity-0 transition-opacity group-hover:opacity-100 md:block"

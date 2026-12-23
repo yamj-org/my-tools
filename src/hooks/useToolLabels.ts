@@ -18,6 +18,14 @@ export const useToolLabels = () => {
       name: t('image_converter_name'),
       description: t('image_converter_description'),
     },
+    image_metadata_remover: {
+      name: t('image_metadata_remover_name'),
+      description: t('image_metadata_remover_description'),
+    },
+    pdf_compressor: {
+      name: t('pdf_compressor_name'),
+      description: t('pdf_compressor_description'),
+    },
     what_is_my_ip: {
       name: t('what_is_my_ip_name'),
       description: t('what_is_my_ip_description'),

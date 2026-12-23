@@ -24,11 +24,15 @@
     "qr_code_generator_name": "QR code generator",
     "qr_code_generator_description": "Create QR codes for links, WiFi, contacts and more, with colors and a logo.",
     "image_converter_name": "PNG ↔ WebP converter",
-    "image_converter_description": "Convert PNG, JPG and WebP images in bulk, right in your browser."
+    "image_converter_description": "Convert PNG, JPG and WebP images in bulk, right in your browser.",
+    "image_metadata_remover_name": "Image metadata remover",
+    "image_metadata_remover_description": "Remove metadata from JPG, PNG and WebP without re-encoding.",
+    "pdf_compressor_name": "PDF compressor",
+    "pdf_compressor_description": "Reduce PDF file size in your browser."
   },
   "HomePage": {
     "meta_title": "All tools",
-    "meta_description": "Free browser tools: QR codes, IP lookup, Random Wheel, code beautifier, Markdown editor and text diff.",
+    "meta_description": "Free browser tools: QR codes, image conversion, image metadata removal, PDF compression, IP lookup, Random Wheel, code beautifier, Markdown editor and text diff.",
     "title": "All tools",
     "description": "Everyday tools that run in your browser."
   },
@@ -275,5 +279,64 @@
   },
   "LocaleSwitcher": {
     "change_language": "Change language"
+  },
+  "ImageMetadataRemoverPage": {
+    "meta_title": "Image metadata remover",
+    "meta_description": "Remove metadata from JPG, PNG and WebP without re-encoding."
+  },
+  "PdfCompressorPage": {
+    "meta_title": "PDF compressor",
+    "meta_description": "Reduce PDF file size in your browser."
+  },
+  "BatchFileTool": {
+    "file_list": "Files",
+    "download_zip": "Download ZIP",
+    "clear_button": "Clear",
+    "page_progress": "Page {current} of {total}",
+    "working": "Processing…",
+    "failed": "Could not process this file",
+    "size_change": "{before} → {after}",
+    "download_button": "Download",
+    "remove_file": "Remove {name}",
+    "privacy_note": "Files stay in your browser and are never uploaded."
+  },
+  "ImageMetadataRemover": {
+    "drop_title": "Drop images here or click to choose",
+    "drop_hint": "JPG, PNG and WebP",
+    "choose_files": "Choose images",
+    "remove_button": "Remove metadata",
+    "keep_profile": "Keep color profile",
+    "exif": "EXIF",
+    "gps": "GPS location",
+    "camera": "Camera model",
+    "xmp": "XMP",
+    "iptc": "IPTC",
+    "comments": "Comments",
+    "text": "Text chunks",
+    "timestamp": "Modification time",
+    "profile": "Color profile",
+    "application": "Application metadata",
+    "no_metadata": "No removable metadata found",
+    "rotation_note": "Rotation info removed; image may display rotated"
+  },
+  "PdfCompressor": {
+    "drop_title": "Drop PDFs here or click to choose",
+    "drop_hint": "Select one or more PDF files",
+    "choose_files": "Choose PDFs",
+    "compress_button": "Compress PDFs",
+    "mode_label": "Compression mode",
+    "recommended": "Recommended",
+    "maximum": "Maximum",
+    "level_label": "Compression level",
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "remove_metadata": "Clear document metadata",
+    "maximum_warning": "Maximum mode turns pages into images. Text becomes non-selectable and non-searchable.",
+    "recommended_hint": "Recommended keeps text selectable and searchable.",
+    "savings": "{percent} saved",
+    "already_optimized": "Already optimized. Original file kept.",
+    "metadata_removed": "File size did not shrink. Metadata was removed.",
+    "failed": "Could not compress this PDF. It may be invalid or encrypted."
   }
 }

@@ -5,7 +5,7 @@ export default createMiddleware(routing);
 
 export const config = {
   // Match all pathnames except for
-  // - … if they start with `/_next`, `/_vercel`, `monitoring` or `api`
+  // - … if they start with `/_next`, `/_vercel`, `monitoring`, `api` or `/pdfjs`
   // - … the ones containing a dot (e.g. `favicon.ico`)
-  matcher: '/((?!_next|_vercel|monitoring|api|.*\\..*).*)',
+  matcher: '/((?!_next|_vercel|monitoring|api|pdfjs(?:/|$)|.*\\..*).*)',
 };

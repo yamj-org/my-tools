@@ -1,5 +1,5 @@
-import { Wrench } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+import { BrandMark } from '@/components/BrandMark';
 import { Link } from '@/libs/I18nNavigation';
 import { AppConfig } from '@/utils/AppConfig';
 
@@ -18,7 +18,7 @@ export const ToolsTemplate = (props: {
             href="/"
             className="flex items-center gap-2 font-semibold text-zinc-900 dark:text-zinc-50"
           >
-            <Wrench className="size-5 text-blue-600" aria-hidden />
+            <BrandMark className="size-7" />
             {AppConfig.name}
           </Link>
           <div className="flex items-center gap-3">{props.headerActions}</div>

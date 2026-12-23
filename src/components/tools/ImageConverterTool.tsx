@@ -1,6 +1,5 @@
 'use client';
 
-import { zipSync } from 'fflate';
 import { Download, FileArchive, ImageUp, RefreshCw, Trash2, X } from 'lucide-react';
 import { useFormatter, useTranslations } from 'next-intl';
 import { useState } from 'react';
@@ -12,11 +11,12 @@ import {
   convertImage,
   getOutputName,
   getSavingsPercent,
-  makeUniqueNames,
   toSizeUnit,
   UnsupportedFormatError,
 } from '@/libs/tools/ImageConvert';
 import { downloadFile } from '@/utils/Download';
+import { downloadFilesZip } from '@/utils/DownloadZip';
+import { FileDropZone } from './FileDropZone';
 
 const MAX_FILES = 50;
 const MAX_FILE_BYTES = 25 * 1024 * 1024;
@@ -44,7 +44,6 @@ export const ImageConverterTool = () => {
   const [quality, setQuality] = useState(DEFAULT_QUALITY);
   const [items, setItems] = useState<ConvertItem[]>([]);
   const [rejected, setRejected] = useState(0);
-  const [dragging, setDragging] = useState(false);
 
   const formatSize = (bytes: number) => {
     const size = toSizeUnit(bytes);
@@ -124,28 +123,9 @@ export const ImageConverterTool = () => {
   };
 
   const downloadZip = async () => {
-    const done = items.filter((item) => item.result !== undefined);
-    const names = makeUniqueNames(done.map((item) => item.result?.name ?? ''));
-    const entries: Record<string, Uint8Array> = {};
-
-    const contents = await Promise.all(
-      done.map(
-        async (item) => new Uint8Array(await (item.result?.blob ?? new Blob()).arrayBuffer()),
-      ),
-    );
-
-    for (const [index, name] of names.entries()) {
-      const content = contents[index];
-
-      if (content) {
-        entries[name] = content;
-      }
-    }
-
-    // Images are already compressed, so the archive only stores them.
-    downloadFile({
+    await downloadFilesZip({
       filename: 'converted-images.zip',
-      content: new Blob([zipSync(entries, { level: 0 })], { type: 'application/zip' }),
+      files: items.flatMap((item) => (item.result ? [item.result] : [])),
     });
   };
 
@@ -193,36 +173,14 @@ export const ImageConverterTool = () => {
         )}
       </div>
 
-      <div
-        className={`relative flex flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed px-6 py-10 text-center transition-colors has-focus-visible:ring-2 has-focus-visible:ring-blue-500 ${dragging ? 'border-blue-500 bg-blue-50 dark:bg-blue-950' : 'border-zinc-300 hover:border-blue-400 dark:border-zinc-700'}`}
-      >
-        <ImageUp className="size-8 text-blue-600" aria-hidden />
-        <span className="font-medium text-zinc-900 dark:text-zinc-50">{t('drop_title')}</span>
-        <span className="text-sm text-zinc-500">
-          {t('drop_hint', { maxFiles: MAX_FILES, maxSize: formatSize(MAX_FILE_BYTES) })}
-        </span>
-        {/* The transparent input covers the zone, so clicks and dropped files reach it natively. */}
-        <input
-          type="file"
-          multiple
-          accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,image/avif"
-          className="absolute inset-0 cursor-pointer opacity-0"
-          aria-label={t('choose_files')}
-          onDragEnter={() => {
-            setDragging(true);
-          }}
-          onDragLeave={() => {
-            setDragging(false);
-          }}
-          onDrop={() => {
-            setDragging(false);
-          }}
-          onChange={(event) => {
-            addFiles(event.target.files);
-            event.target.value = '';
-          }}
-        />
-      </div>
+      <FileDropZone
+        icon={ImageUp}
+        title={t('drop_title')}
+        hint={t('drop_hint', { maxFiles: MAX_FILES, maxSize: formatSize(MAX_FILE_BYTES) })}
+        accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,image/avif"
+        label={t('choose_files')}
+        onFiles={addFiles}
+      />
 
       {rejected > 0 && (
         <p role="alert" className="text-sm text-red-600 dark:text-red-400">

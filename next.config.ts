@@ -1,7 +1,9 @@
 import './src/libs/Env';
+import { cpSync } from 'node:fs';
 import { withSentryConfig } from '@sentry/nextjs';
 import type { NextConfig } from 'next';
 import createNextIntlPlugin from 'next-intl/plugin';
+import { PHASE_DEVELOPMENT_SERVER, PHASE_PRODUCTION_BUILD } from 'next/constants.js';
 
 // Define the base Next.js configuration
 const baseConfig: NextConfig = {
@@ -72,5 +74,14 @@ if (!process.env.NEXT_PUBLIC_SENTRY_DISABLED) {
   });
 }
 
-const nextConfig = configWithPlugins;
+const nextConfig = (phase: string) => {
+  if (phase === PHASE_DEVELOPMENT_SERVER || phase === PHASE_PRODUCTION_BUILD) {
+    for (const directory of ['wasm', 'cmaps', 'standard_fonts']) {
+      cpSync(`node_modules/pdfjs-dist/${directory}`, `public/pdfjs/${directory}`, {
+        recursive: true,
+      });
+    }
+  }
+  return configWithPlugins;
+};
 export default nextConfig;

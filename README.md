@@ -6,6 +6,8 @@ Everyday tools in one Next.js site. Every tool runs in the browser except the IP
 | --- | --- | --- |
 | QR code generator | `/tools/qr-code-generator` | URL, text, email, phone, SMS, WiFi, contact card, location and event codes. Colors, margin, error correction and logo. PNG, JPG or SVG download, copy image, saved history. |
 | PNG ↔ WebP converter | `/tools/image-converter` | Bulk convert PNG, JPG and WebP (also reads GIF, BMP, AVIF) to WebP, PNG or JPG with a quality slider (default 90), drag and drop, before/after sizes, single or ZIP download. Runs on a canvas in the browser. |
+| Image metadata remover | `/tools/remove-image-metadata` | Inspect and remove JPG, PNG and WebP metadata without re-encoding, with optional color profile retention. |
+| PDF compressor | `/tools/compress-pdf` | Shrink PDFs in your browser while keeping text selectable, or rasterize pages for maximum compression. |
 | What is my IP | `/tools/what-is-my-ip` | Public IPv4 and IPv6, location, ISP, time zone and ASN, plus a lookup for any IP. |
 | Random Wheel | `/tools/random-wheel` | Fair random spins with `crypto.getRandomValues`, shuffle, A–Z sort, winners history, option to remove the winner. |
 | Text diff | `/tools/text-diff` | Character, word or line diff, inline or side by side, ignore case and whitespace, live word, character, line, sentence and paragraph counts. |

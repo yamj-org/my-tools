@@ -5,6 +5,8 @@ import { AppConfig } from '@/utils/AppConfig';
 const TOOL_PAGES = [
   { path: '/tools/qr-code-generator', title: 'QR code generator' },
   { path: '/tools/image-converter', title: 'PNG ↔ WebP converter' },
+  { path: '/tools/remove-image-metadata', title: 'Image metadata remover' },
+  { path: '/tools/compress-pdf', title: 'PDF compressor' },
   { path: '/tools/what-is-my-ip', title: 'What is my IP address' },
   { path: '/tools/random-wheel', title: 'Random Wheel' },
   { path: '/tools/text-diff', title: 'Text diff and word count' },

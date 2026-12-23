@@ -24,11 +24,15 @@
     "qr_code_generator_name": "Tạo mã QR",
     "qr_code_generator_description": "Tạo mã QR cho liên kết, WiFi, danh bạ và nhiều hơn, kèm màu sắc và logo.",
     "image_converter_name": "Chuyển PNG ↔ WebP",
-    "image_converter_description": "Chuyển đổi hàng loạt ảnh PNG, JPG và WebP ngay trên trình duyệt."
+    "image_converter_description": "Chuyển đổi hàng loạt ảnh PNG, JPG và WebP ngay trên trình duyệt.",
+    "image_metadata_remover_name": "Xóa siêu dữ liệu ảnh",
+    "image_metadata_remover_description": "Xóa siêu dữ liệu khỏi ảnh JPG, PNG và WebP mà không mã hóa lại.",
+    "pdf_compressor_name": "Nén PDF",
+    "pdf_compressor_description": "Giảm dung lượng tệp PDF ngay trên trình duyệt."
   },
   "HomePage": {
     "meta_title": "Tất cả công cụ",
-    "meta_description": "Công cụ miễn phí trên trình duyệt: mã QR, tra cứu IP, vòng quay ngẫu nhiên, làm đẹp mã, soạn Markdown và so sánh văn bản.",
+    "meta_description": "Công cụ miễn phí trên trình duyệt: mã QR, chuyển đổi ảnh, xóa siêu dữ liệu ảnh, nén PDF, tra cứu IP, vòng quay ngẫu nhiên, làm đẹp mã, soạn Markdown và so sánh văn bản.",
     "title": "Tất cả công cụ",
     "description": "Công cụ hằng ngày chạy ngay trên trình duyệt của bạn."
   },
@@ -275,5 +279,64 @@
   },
   "LocaleSwitcher": {
     "change_language": "Đổi ngôn ngữ"
+  },
+  "ImageMetadataRemoverPage": {
+    "meta_title": "Xóa siêu dữ liệu ảnh",
+    "meta_description": "Xóa siêu dữ liệu khỏi ảnh JPG, PNG và WebP mà không mã hóa lại."
+  },
+  "PdfCompressorPage": {
+    "meta_title": "Nén PDF",
+    "meta_description": "Giảm dung lượng tệp PDF ngay trên trình duyệt."
+  },
+  "BatchFileTool": {
+    "file_list": "Danh sách tệp",
+    "download_zip": "Tải tệp ZIP",
+    "clear_button": "Xóa danh sách",
+    "page_progress": "Trang {current}/{total}",
+    "working": "Đang xử lý…",
+    "failed": "Không thể xử lý tệp này",
+    "size_change": "{before} → {after}",
+    "download_button": "Tải xuống",
+    "remove_file": "Xóa {name}",
+    "privacy_note": "Tệp được xử lý ngay trong trình duyệt và không được tải lên."
+  },
+  "ImageMetadataRemover": {
+    "drop_title": "Thả ảnh vào đây hoặc bấm để chọn",
+    "drop_hint": "JPG, PNG và WebP",
+    "choose_files": "Chọn ảnh",
+    "remove_button": "Xóa siêu dữ liệu",
+    "keep_profile": "Giữ hồ sơ màu",
+    "exif": "EXIF",
+    "gps": "Vị trí GPS",
+    "camera": "Mẫu máy ảnh",
+    "xmp": "XMP",
+    "iptc": "IPTC",
+    "comments": "Chú thích",
+    "text": "Khối văn bản",
+    "timestamp": "Thời điểm chỉnh sửa",
+    "profile": "Hồ sơ màu",
+    "application": "Siêu dữ liệu ứng dụng",
+    "no_metadata": "Không tìm thấy siêu dữ liệu có thể xóa",
+    "rotation_note": "Thông tin xoay bị xóa, ảnh có thể hiển thị sai chiều"
+  },
+  "PdfCompressor": {
+    "drop_title": "Thả tệp PDF vào đây hoặc bấm để chọn",
+    "drop_hint": "Chọn một hoặc nhiều tệp PDF",
+    "choose_files": "Chọn tệp PDF",
+    "compress_button": "Nén tệp PDF",
+    "mode_label": "Chế độ nén",
+    "recommended": "Khuyên dùng",
+    "maximum": "Tối đa",
+    "level_label": "Mức nén",
+    "low": "Thấp",
+    "medium": "Vừa",
+    "high": "Cao",
+    "remove_metadata": "Xóa siêu dữ liệu tài liệu",
+    "maximum_warning": "Chế độ tối đa chuyển các trang thành ảnh. Văn bản sẽ không thể chọn hoặc tìm kiếm.",
+    "recommended_hint": "Chế độ khuyên dùng giữ khả năng chọn và tìm kiếm văn bản.",
+    "savings": "Giảm {percent} dung lượng",
+    "already_optimized": "Tệp đã được tối ưu. Giữ nguyên tệp gốc.",
+    "metadata_removed": "Dung lượng tệp không giảm. Siêu dữ liệu đã được xóa.",
+    "failed": "Không thể nén tệp PDF này. Tệp có thể không hợp lệ hoặc đã được mã hóa."
   }
 }
